@@ -1,0 +1,30 @@
+{
+  "// INSTRUCTIONS": "Fill in VPS and auth settings below, then run install.ps1 as Administrator",
+
+  "vps": {
+    "host": "YOUR_VPS_IP_OR_DOMAIN",
+    "port": 22,
+    "user": "YOUR_VPS_USER",
+    "ssh_key_path": "",
+    "remote_port": 8443
+  },
+
+  "server": {
+    "local_port": 7719,
+    "auth_key": "",
+    "allowed_roots": ["C:\\"],
+    "denied_patterns": [
+      "*.exe",
+      "\\Windows\\",
+      "\\Program Files\\",
+      "\\$Recycle.Bin\\"
+    ],
+    "max_file_size_mb": 500
+  },
+
+  "service": {
+    "task_name": "RemoteFileAccess",
+    "reconnect_interval_sec": 15,
+    "log_file": ""
+  }
+}
